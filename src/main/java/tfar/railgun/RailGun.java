@@ -19,7 +19,7 @@ public class RailGun implements ModInitializer {
 	public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
 	public static final Item RAIL_GUN = Items.registerItem(itemId("rail_gun"),
-            RailGunItem::new,new Item.Properties());
+            RailGunItem::new,new Item.Properties().durability(1));
 
 	private static ResourceKey<Item> itemId(String string) {
 		return ResourceKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(MOD_ID,string));

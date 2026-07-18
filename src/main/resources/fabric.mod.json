@@ -7,6 +7,7 @@
 	"authors": [
 		"Tfarcenim"
 	],
+	"accessWidener": "railgun.accesswidener",
 	"contact": {
 		"homepage": "https://fabricmc.net/",
 		"sources": "https://github.com/FabricMC/fabric-example-mod"
@@ -18,7 +19,9 @@
 		"main": [
 			"tfar.railgun.RailGun"
 		],
-		"client": ["tfar.railgun.mixin.RailGunClient"]
+		"client": [
+          "tfar.railgun.RailGunClient"
+        ]
 	},
 	"mixins": [
 		"railgun.mixins.json"

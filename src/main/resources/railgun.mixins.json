@@ -3,7 +3,7 @@
 	"package": "tfar.railgun.mixin",
 	"compatibilityLevel": "JAVA_21",
 	"mixins": [
-		"ExampleMixin"
+      "PlayerMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

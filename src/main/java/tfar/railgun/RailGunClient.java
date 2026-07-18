@@ -1,4 +1,4 @@
-package tfar.railgun.mixin;
+package tfar.railgun;
 
 import net.fabricmc.api.ClientModInitializer;
 

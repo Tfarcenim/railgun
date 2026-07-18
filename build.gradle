@@ -56,6 +56,12 @@ jar {
 		rename { "${it}_$projectName"}
 	}
 }
+loom {
+	def aw = file("src/main/resources/${mod_id}.accesswidener")
+	if (aw.exists()) {
+		accessWidenerPath.set(aw)
+	}
+}
 
 // configure the maven publication
 publishing {
